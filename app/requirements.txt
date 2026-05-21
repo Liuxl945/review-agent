@@ -1,0 +1,14 @@
+# 核心大模型调用
+langchain==0.3.30
+langchain-openai==0.3.35
+python-dotenv==1.0.1
+
+# 文档解析（PDF/Word）
+pypdf==4.3.1
+python-docx==0.8.11
+
+# FastAPI 接口服务
+fastapi==0.115.6
+uvicorn==0.25.0
+python-multipart==0.0.15
+typing = 3.7.4.3
