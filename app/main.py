@@ -7,9 +7,9 @@ from fastapi.middleware.cors import CORSMiddleware
 from typing import Annotated
 
 # 导入审查逻辑和工具函数
-from review import review_contract, PURCHASE_RULES
-from utils import read_file_content
-from logger import log_info, log_error
+from app.review import review_contract, PURCHASE_RULES
+from app.utils import read_file_content
+from app.logger import log_info, log_error
 
 # ===================== FastAPI 应用初始化 =====================
 app = FastAPI(title="采购合同审查Agent", version="1.0")
